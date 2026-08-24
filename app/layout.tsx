@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "App",
-  description: "Built by Constructor",
+  title: "Agentic Infrastructure - Vercel",
+  description: "The autonomous stack for every app and agent.",
 };
 
 export default function RootLayout({
